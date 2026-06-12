@@ -1,4 +1,4 @@
-import Header from '../components/common/Header';
+import Header from '../components/common/Header.jsx';
 import Footer from '../components/common/Footer';
 import { Outlet } from 'react-router-dom';
 
@@ -6,7 +6,7 @@ const MainLayout = () => {
   return (
     <div className="min-h-screen flex flex-col">
       <Header />
-      <main className="flex-grow container mx-auto px-4 py-8">
+      <main className="flex-grow">
         <Outlet />
       </main>
       <Footer />

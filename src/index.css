@@ -18,11 +18,10 @@
 
 body {
   margin: 0;
-  display: flex;
-  place-items: center;
   min-width: 320px;
   min-height: 100vh;
   font-family: "Archivo Black", cursive;
+  text-transform: uppercase;
   font-optical-sizing: auto;
   font-weight: 100;
   font-style: normal;
@@ -32,11 +31,181 @@ a {
   text-decoration: none;
   transition: color 0.3s ease-in-out;
   text-transform: none;
-  list-style-type: disc;
 }
 
 #root {
   width: 100%;
+}
+
+@keyframes vp-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+.hero-gradient {
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.946) 0%,
+    rgb(20, 16, 255) 70%,
+    rgb(21, 21, 75) 130%
+  );
+}
+
+@keyframes vp-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes vp-gradient-pan {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.vp-reveal {
+  animation: vp-fade-up 700ms cubic-bezier(0.2, 0.9, 0.2, 1) both;
+}
+
+.vp-reveal-2 {
+  animation-delay: 120ms;
+}
+
+.vp-reveal-3 {
+  animation-delay: 240ms;
+}
+
+@keyframes vp-fliptext {
+  0% {
+    opacity: 0;
+    transform: perspective(900px) rotateX(90deg);
+    filter: blur(8px);
+  }
+  60% {
+    opacity: 1;
+    transform: perspective(900px) rotateX(-12deg);
+    filter: blur(2px);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(900px) rotateX(0deg);
+    filter: blur(0);
+  }
+}
+
+.vp-fliptext {
+  display: inline-block;
+  transform-origin: 50% 60%;
+  backface-visibility: hidden;
+  will-change: transform, opacity, filter;
+  animation: vp-fliptext 900ms cubic-bezier(0.2, 0.9, 0.2, 1) both;
+}
+
+.vp-fliptext-2 {
+  animation-delay: 120ms;
+}
+
+.vp-fliptext-3 {
+  animation-delay: 240ms;
+}
+
+.vp-float {
+  animation: vp-float 5s ease-in-out infinite;
+}
+
+.vp-hero-bg {
+  background-size: 200% 200%;
+  animation: vp-gradient-pan 14s ease-in-out infinite;
+}
+
+.animate-export {
+  transform-style: preserve-3d;
+  will-change: transform;
+  animation: vp-rotate-y-360 4.8s linear infinite;
+}
+
+@keyframes vp-rotate-y-360 {
+  from {
+    transform: perspective(1000px) rotateY(0deg);
+  }
+  to {
+    transform: perspective(1000px) rotateY(360deg);
+  }
+}
+
+@keyframes vp-rocket-engine {
+  0%, 100% {
+    transform: translate(0, 0) rotate(-15deg) scale(1);
+    filter: drop-shadow(0 0 0px rgba(255, 100, 0, 0));
+  }
+  25% {
+    transform: translate(-2px, 2px) rotate(-14.2deg) scale(1.03);
+    filter: drop-shadow(0 10px 20px rgba(255, 80, 0, 0.6));
+  }
+  50% {
+    transform: translate(2px, -2px) rotate(-15.8deg) scale(1);
+    filter: drop-shadow(0 0 0px rgba(255, 100, 0, 0));
+  }
+  75% {
+    transform: translate(-2px, -2px) rotate(-14.5deg) scale(1.03);
+    filter: drop-shadow(0 10px 25px rgba(255, 150, 0, 0.6));
+  }
+}
+
+@keyframes vp-smoke-expand {
+  0% {
+    transform: translateY(0) scale(0.5);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(150px) scale(2.5);
+    opacity: 0;
+  }
+}
+
+@keyframes vp-fire-flicker {
+  0%, 100% { transform: scaleY(1) translateY(0); opacity: 0.9; }
+  50% { transform: scaleY(1.3) translateY(5px); opacity: 1; }
+}
+
+.animate-smoke {
+  animation: vp-smoke-expand 1.5s ease-out infinite;
+}
+
+.animate-fire {
+  animation: vp-fire-flicker 0.1s ease-in-out infinite;
+}
+
+.animate-rocket-engine {
+  animation: vp-rocket-engine 0.15s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vp-reveal,
+  .vp-fliptext,
+  .vp-float,
+  .vp-hero-bg,
+  .animate-export {
+    animation: none;
+  }
 }
 
 @media (prefers-color-scheme: light) {
@@ -44,4 +213,24 @@ a {
     color: #213547;
     background-color: #ffffff;
   }
+}
+
+@keyframes vp-gradient-pan {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.hero {
+  background-color: linear-gradient(10deg, #1c0bb8 0%, #059a37 50%, #b62b2b 100%);
+}
+
+.test {
+  transform: translate3d(0px, 0%, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg); opacity: 1; transform-style: preserve-3d;
 }

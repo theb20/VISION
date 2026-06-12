@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <!-- Manifest unique pour PWA -->
-    <link rel="manifest" href="/assets/favicon/site.webmanifest" />
+    <link rel="manifest" href="/favicon/site.webmanifest" />
 
     <!-- Viewport -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
@@ -59,12 +59,12 @@
     <meta name="twitter:image" content="https://www.visionplus-studio.fr/assets/Logo_port.png" />
 
     <!-- Icons -->
-    <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon/favicon-96x96.png" />
-    <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg" />
-    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon/web-app-manifest-192x192.png" />
-    <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon/web-app-manifest-512x512.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png" />
-    <link rel="shortcut icon" href="/assets/favicon/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon/favicon-96x96.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon/web-app-manifest-192x192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/favicon/web-app-manifest-512x512.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
+    <link rel="shortcut icon" href="/favicon/favicon.ico" />
 
     <!-- Theme Color -->
     <meta name="theme-color" content="#9333ea" media="(prefers-color-scheme: light)" />
@@ -75,22 +75,35 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
     <meta name="google-site-verification" content="1HqEeuBIbD9Uyn0EYXze4x7es9LZMI4D-WEwC1fF_5M" />
+    <meta name="google-site-verification" content="1BP5e2qh28RIJt0qGs37Ji7LmglmVUr4-g66OJP3EXA" />
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Ali Mabeba Florentin",
-        "url": "https://www.visionplus-studio.fr/",
-        "image": "https://www.visionplus-studio.fr/assets/Logo_port.png",
-        "sameAs": [
-          "https://github.com/theb20",
-          "https://www.linkedin.com/in/fr%C3%A9d%C3%A9rick-ahobaut-b85301322/"
-        ],
-        "jobTitle": "Communication Audiovisuelle",
-        "worksFor": { "@type": "Organization", "name": "Vision+ Studio" },
-        "description": "Agence de Communication Audiovisuelle. Ensemble, donnons vie à vos projet / optimisons au mieux votre entreprise."
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://www.visionplus-studio.fr/#organization",
+            "name": "Vision+ Studio",
+            "url": "https://www.visionplus-studio.fr/",
+            "logo": "https://www.visionplus-studio.fr/favicon/web-app-manifest-512x512.png",
+            "sameAs": [
+              "https://github.com/theb20",
+              "https://www.linkedin.com/in/fr%C3%A9d%C3%A9rick-ahobaut-b85301322/"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://www.visionplus-studio.fr/#person",
+            "name": "Ali Mabeba Florentin",
+            "url": "https://www.visionplus-studio.fr/",
+            "image": "https://www.visionplus-studio.fr/og-image.png",
+            "jobTitle": "Communication Audiovisuelle",
+            "worksFor": { "@id": "https://www.visionplus-studio.fr/#organization" },
+            "description": "Agence de Production Audiovisuelle. Ensemble, donnons vie à vos projet / optimisons au mieux votre entreprise."
+          }
+        ]
       }
     </script>
 

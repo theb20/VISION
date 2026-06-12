@@ -1,7 +1,7 @@
 const About = () => {
   return (
     <div className="max-w-4xl mx-auto">
-      <h1 className="text-3xl font-bold mb-6">À propos de VISION+</h1>
+      <h1 className="text-2xl sm:text-3xl font-bold mb-6">À propos de VISION+</h1>
       <p className="text-gray-700 leading-relaxed mb-4">
         Cette application a été configurée pour être à la fois performante et scalable.
       </p>

@@ -11,8 +11,14 @@ const Footer = () => {
 
   return (
     <footer className="bg-black text-white mt-auto">
-      <div className="container mx-auto px-6 py-16 text-center">
-        <div className="text-4xl font-extrabold tracking-wide">Vision+ Studio</div>
+      <div className="container mx-auto px-4 sm:px-6 py-12 sm:py-16 text-center">
+        <div className="flex justify-center">
+          <img
+            src="/logo-vision.png"
+            className="h-10 w-auto sm:h-12"
+            alt="logo vision plus studio"
+          />
+        </div>
 
         <nav aria-label="Navigation footer" className="mt-8">
           <ul className="flex flex-wrap justify-center gap-x-8 gap-y-3 text-sm text-white/80 list-none m-0 p-0">
