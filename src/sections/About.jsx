@@ -5,7 +5,7 @@ const About = () => {
     {
       text: "bonne strategie",
       textone: "Nous créons des productions cinématographiques modernes capables de captiver, transmettre une émotion et laisser une empreinte durable.",
-      img: '/1.png',
+      img: '/3.png',
     },
     {
       text: "impactant",
@@ -15,16 +15,16 @@ const About = () => {
     {
       text: "unique",
       textone: "Nous créons des productions cinématographiques modernes capables de captiver, transmettre une émotion et laisser une empreinte durable.",
-      img: '/3.png',
+      img: '/1.png',
     },
   ]
   
   return (
-    <section className=" mt-20 flex flex-col items-center justify-between relative overflow-hidden z-0 pt-3 px-30">          
-      <div className="text-black text-center flex flex-col items-center justify-center">
-        <h2 className="text-6xl font-bold w-150 text-center text-blue-5e00 mb-4">Chaque marque possède une histoire.</h2>
-        <p className="text-4xl font-bold">Chaque projet mérite une identité visuelle forte.</p>
-        <p className="text-1xl font-bold mt-30 w-[56%] mx-auto">Nous créons des productions cinématographiques modernes capables de captiver, transmettre une émotion et laisser une empreinte durable.</p>
+    <section className=" mt-20 flex flex-col items-center justify-between relative overflow-hidden z-0 pt-3 px-4 md:px-10">          
+      <div className="text-black text-center flex flex-col items-center justify-center max-w-4xl">
+        <h2 className="text-4xl md:text-6xl font-bold text-center text-blue-900 mb-4">Chaque marque possède une histoire.</h2>
+        <p className="text-2xl md:text-4xl font-bold">Chaque projet mérite une identité visuelle forte.</p>
+        <p className="text-lg md:text-xl font-bold mt-8 md:mt-12 w-full md:w-[70%] mx-auto">Nous créons des productions cinématographiques modernes capables de captiver, transmettre une émotion et laisser une empreinte durable.</p>
       </div>
       <div className="py-4 px-6">
  
@@ -33,13 +33,13 @@ const About = () => {
       {data.map((item, index) => (
         <div
           key={index}
-          className="bg-white w-100 flex flex-col items-center justify-center  transition-all duration-300 "
+          className="bg-white w-full flex flex-col items-center justify-center  transition-all duration-300 "
         >
           <div className="w-18 h-18 rounded-2xl flex items-center justify-center mb-6">
             <img
               src={item.img}
               alt={item.text}
-              className="w-full h-fullobject-contain"
+              className="w-full h-full object-contain"
             />
           </div>
 
@@ -47,7 +47,7 @@ const About = () => {
             {item.text}
           </h2>
 
-          <p className="text-gray-500 text-center leading-relaxed">
+          <p className="text-gray-900 text-bold text-center leading-relaxed">
             {item.textone}
           </p>
 

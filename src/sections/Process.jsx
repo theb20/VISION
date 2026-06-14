@@ -26,7 +26,7 @@ const Process = () => {
 
         {/* Rocket Icon */}
         <div className="relative mt-20 flex justify-start pl-8 md:pl-20">
-          <div className="relative h-[400px] text-[200px] select-none cursor-default">
+          <div className="relative select-none cursor-default">
             
             {/* Smoke Particles */}
             <div className="absolute -bottom-20 left-1/2 -translate-x-1/2 flex flex-col items-center">
@@ -34,13 +34,6 @@ const Process = () => {
               <div className="absolute top-4 w-20 h-20 bg-gray-400/30 blur-2xl rounded-full animate-smoke" style={{ animationDelay: '0.4s' }}></div>
               <div className="absolute top-8 w-24 h-24 bg-gray-200/20 blur-3xl rounded-full animate-smoke" style={{ animationDelay: '0.8s' }}></div>
             </div>
-
-          
-            
-            {/* The Rocket with intense vibration */}
-            <span className="inline-block animate-rocket-engine">
-              🚀
-            </span>
           </div>
         </div>
 
